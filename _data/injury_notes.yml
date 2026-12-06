@@ -5,8 +5,10 @@
   extraLabel: "Afrik-Foot · 复合伤细节报道"
   extraUrl: "https://www.afrik-foot.com/en-ng/super-eagles-getafe-uche-nigeria-afcon"
 "2026-11-21|Désiré Doué":
-  event: "杜埃在客场对尼斯的法甲比赛中右膝受伤。11 月 22 日，巴黎圣日耳曼确认右膝前十字韧带断裂，并宣布计划在 11 月底前进行手术。"
+  event: "杜埃在客场对尼斯的法甲比赛中右膝受伤。巴黎圣日耳曼于 11 月 22 日确认右膝前十字韧带断裂。"
   sourceLabel: "巴黎圣日耳曼 · 杜埃医疗公告"
+  injury: "右膝前十字韧带断裂。11 月 30 日，巴黎圣日耳曼确认他已在多哈 Aspetar 医院成功接受右膝前十字韧带手术，随后进入康复。"
+  links: [{"label": "11 月 30 日术后｜杜埃", "url": "https://www.psg.fr/content/point-medical-concernant-desire-doue-paris-saint-germain-20262027"}]
 "2026-07-06|Amadou Onana":
   event: "阿马杜-奥纳纳在世界杯比利时队对美国队的比赛中受伤。"
 "2026-08-09|Laurent Abergel":
@@ -51,23 +53,39 @@
   event: "戈尔卡-古鲁塞塔在毕尔巴鄂竞技对瓦伦西亚的比赛中受伤。"
 "2026-10-20|Khvicha Kvaratskhelia":
   event: "克瓦拉茨赫利亚在巴黎圣日耳曼对巴塞罗那的欧冠中受伤。"
+  injury: "右膝前十字韧带断裂。10 月 27 日，巴黎圣日耳曼通报他已在多哈 Aspetar 医院成功接受右膝前十字韧带手术，随后开始康复。"
+  links: [{"label": "10 月 27 日术后｜克瓦拉茨赫利亚", "url": "https://www.psg.fr/content/point-medical-concernant-khvicha-kvaratskhelia-paris-saint-germain-2026-2027"}]
 "2026-11-01|Álvaro Mantilla":
   event: "阿尔瓦罗-曼蒂利亚在桑坦德竞技对皇家马德里的比赛中受伤。"
+  injury: "右膝前十字韧带断裂。11 月 11 日，桑坦德竞技确认其右膝前十字韧带重建手术成功，他已出院并开始康复。"
+  links: [{"label": "11 月 11 日术后｜曼蒂利亚", "url": "https://www.futbolfantasy.com/laliga/noticias/154617-mantilla-operado-con-exito-del-ligamento-cruzado"}]
 "2026-11-12|Alfonso González（Alfon）":
   event: "阿尔方-冈萨雷斯在塞维利亚一线队训练中受伤。"
+  injury: "右膝前十字韧带断裂。《塞维利亚日报》11 月 19 日报道，他已接受右膝手术。"
+  links: [{"label": "11 月 19 日术后报道｜阿尔方", "url": "https://www.diariodesevilla.es/sevillafc/carmona-alfon-han-pasado-quirofano_0_2008541343.html"}]
 "2026-11-18|Àlex Calatrava":
   event: "卡拉特拉瓦在西班牙人一线队训练中受伤。"
+  injury: "左膝前十字韧带断裂。11 月 24 日，西班牙人确认他在巴塞罗那成功接受左膝前十字韧带手术，并进入第一阶段康复。"
+  links: [{"label": "11 月 24 日术后｜卡拉特拉瓦", "url": "https://www.rcdespanyol.com/en/new/cala-undergoes-surgery/21090"}]
 "2026-11-22|Lorenzo Colombo":
-  event: "科隆博在热那亚客场 2–0 战胜萨索洛的意甲比赛末段替补登场后右膝受伤。热那亚 11 月 23 日公布检查结果，并宣布将安排专科会诊和韧带重建手术。"
-  injury: "右膝前十字韧带损伤，拟接受韧带重建手术。"
+  event: "科隆博在热那亚客场 2–0 战胜萨索洛的意甲比赛末段替补登场后右膝受伤。热那亚于 11 月 23 日公布检查结果。"
+  injury: "右膝前十字韧带损伤。12 月 3 日，热那亚确认他在里昂成功接受右膝前十字韧带重建手术，随后开始康复。"
   noticeDate: "2026-11-23"
   sourceLabel: "热那亚 · 科隆博医疗公告"
   extraLabel: "ANSA · 科隆博伤情报道"
   extraUrl: "https://www.ansa.it/sito/notizie/sport/2026/11/23/calcio-genoa-per-colombo-rottura-del-legamento-crociato-anteriore-destro_8090c514-ea6f-4b4f-bf52-84a9029e582e.html"
+  links: [{"label": "12 月 3 日术后｜科隆博", "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/03/calcio-genoa-colombo-operato-al-ginocchio-a-lione-da-sonnery-cottet_cb5c783b-95e7-47eb-8a65-4cf19882fcb5.html"}]
 "2026-11-23|Manu Sánchez":
   event: "莱万特马努-桑切斯在西甲第 13 轮主场对埃尔切的比赛中左膝受伤，第 56 分钟被换下。莱万特次日公布检查结果。"
-  injury: "左膝前十字韧带断裂，将于近日接受手术。"
+  injury: "左膝前十字韧带断裂。莱万特 11 月 24 日通报将安排手术，截至 12 月 6 日未查到术后公告。"
   noticeDate: "2026-11-24"
   sourceLabel: "莱万特 · 马努-桑切斯医疗公告"
   extraLabel: "西甲官方 · 比赛记录"
   extraUrl: "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-levante-ud-elche-cf-13"
+"2026-12-04|Gabriel Moscardo":
+  event: "莫斯卡多在西甲第 15 轮客场对阿拉维斯的比赛中右膝受伤，第 33 分钟被波尔-洛萨诺换下。西班牙人次日确认右膝前十字韧带断裂。"
+  injury: "右膝前十字韧带断裂。"
+  noticeDate: "2026-12-05"
+  sourceLabel: "西班牙人 · 莫斯卡多医疗公告"
+  extraLabel: "西甲官方 · 比赛记录"
+  extraUrl: "https://www.laliga.com/es-EG/partido/temporada-2026-2027-laliga-ea-sports-deportivo-alaves-rcd-espanyol-de-barcelona-15"

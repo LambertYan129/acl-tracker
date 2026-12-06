@@ -172,3 +172,9 @@
   flag: "assets/acl/flags/es.webp"
   portrait: "assets/acl/players/manu-sanchez.webp"
   portraitSource: "https://www.geniescout.com/scope/67284340.png"
+"Gabriel Moscardo":
+  birthday: "2005-09-28"
+  nationality: "巴西"
+  flag: "assets/acl/flags/br.webp"
+  portrait: "assets/acl/players/gabriel-moscardo.webp"
+  portraitSource: "https://www.geniescout.com/scope/2000208439.png"
