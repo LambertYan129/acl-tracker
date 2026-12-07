@@ -1090,6 +1090,36 @@
     "portrait": "assets/acl/players/fm-67288555.webp",
     "portraitSource": "https://www.geniescout.com/scope/67288555.png"
   },
+  "2026-05-10|Bryan Okoh": {
+    "nationality": "瑞士",
+    "flag": "assets/acl/flags/ch.webp",
+    "age": 22,
+    "event": "法甲第 33 轮，欧塞尔主场对尼斯。奥科在第 13 分钟伤退，由克莱芒-阿克帕换下。",
+    "injury": "左膝前十字韧带断裂。5 月 12 日《队报》报道确诊，5 月 15 日欧塞尔主帅确认是左膝。",
+    "noticeDate": "2026-05-12",
+    "originalDate": "2026-05-10",
+    "positions": {
+      "source": "https://efem.club/players/84156412-Bryan-Okoh",
+      "version": "27.0.0",
+      "conversion": "floor(positionProficiency / 5)",
+      "scores": {
+        "DC": 20
+      }
+    },
+    "birthday": "2003-05-16",
+    "portrait": "assets/acl/players/fm-84156412.webp",
+    "portraitSource": "https://www.geniescout.com/scope/84156412.png",
+    "links": [
+      {
+        "label": "查看比赛战报",
+        "url": "https://www.aja.fr/enorme-laja-renverse-nice"
+      },
+      {
+        "label": "查看诊断报道",
+        "url": "https://www.lequipe.fr/Football/Actualites/Rupture-du-ligament-croise-anterieur-d-un-genou-pour-le-defenseur-d-auxerre-bryan-okoh/1675186"
+      }
+    ]
+  },
   "2026-05-17|Fabiano Parisi": {
     "nationality": "意大利",
     "flag": "assets/acl/flags/it.webp",

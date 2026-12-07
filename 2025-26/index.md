@@ -51,6 +51,7 @@ archive_badges: badges_2025_26
 | 2026-04-04 | 斯豪腾 | Jerdy Schouten | 中场 | 埃因霍温 | 荷甲 | 右膝前十字韧带 | 比赛 | [查看公告](https://www.psv.nl/en/media/article/news-medical-update-jerdy-schouten-1) |
 | 2026-04-24 | 斯特凡-扎加杜 | Stephan Zagadou | 后卫 | 勒阿弗尔 | 法甲 | 前十字韧带损伤（侧别未公开） | 训练 | [查看公告](https://www.lequipe.fr/Football/Actualites/Grosse-blessure-et-fin-de-saison-pour-stephan-zagadou-jeune-defenseur-du-havre-touche-aux-ligaments-croises/1670499) |
 | 2026-04-25 | 哈维-西蒙斯 | Xavi Simons | 中场 | 托特纳姆热刺 | 英超 | 右膝前十字韧带 | 比赛 | [查看公告](https://www.tottenhamhotspur.com/news/1061881/injury-update-xavi-simons) |
+| 2026-05-10 | 布赖恩-奥科 | Bryan Okoh | 后卫 | 欧塞尔 | 法甲 | 左膝前十字韧带 | 比赛 | [查看报道](https://www.lequipe.fr/Football/Actualites/Ligue-1-auxerre-ira-a-lille-sans-bryan-okoh-romain-faivre-ni-fredrik-oppegard-clement-akpa-incertain/1675970) |
 | 2026-05-17 | 帕里西 | Fabiano Parisi | 后卫 | 佛罗伦萨 | 意甲 | 右膝前十字韧带 | 比赛 | [查看公告](https://sport.sky.it/calcio/serie-a/2026/05/18/parisi-fiorentina-infortunio-news) |
 | 2026-05-24 | 迭戈-洛佩斯 | Diego López | 前锋 | 瓦伦西亚 | 西甲 | 右膝前十字韧带 | 比赛 | [查看公告](https://www.valenciacf.com/parte-medico-diego-lopez4) |
 | 2026-06-26 | 乌加特 | Manuel Ugarte | 中场 | 曼联 | 英超 | 左膝前十字韧带 | 比赛 | [查看公告](https://www.premierleague.com/en/news/4676926/manuel-ugarte-injury-update) |
