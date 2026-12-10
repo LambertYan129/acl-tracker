@@ -39,3 +39,5 @@ ACL Tracker 从 2026–27 赛季的伤病名单起步，随后回补了 2025–2
 | `assets/acl/` | 本站使用的球员头像、队徽、联赛标志和国旗。 |
 
 站点由 GitHub Pages 从 `main` 分支的仓库根目录构建。日常维护时，可用 GitHub Desktop 提交并推送本次改动的文件。
+
+赛季菜单的折射使用 Liquid Glass UI 的 WebGL 渲染器和页面采样代码。浏览器版位于 `assets/acl/vendor/liquid-glass.js`，基于上游提交 `bd3f621`，许可证随文件提供。[Liquid Glass UI 源码](https://github.com/bilalgursen/liquid-glass/tree/bd3f6213581817b8f376e4183882c1b5e5683b1c)

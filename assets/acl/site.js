@@ -329,3 +329,116 @@ const table = document.querySelector("main table");
       filter();
       tools.hidden = false;
     }
+
+initSeasonGlass();
+
+function initSeasonGlass() {
+  const picker = document.querySelector(".season-picker");
+  if (!picker) return;
+
+  const summary = picker.querySelector("summary");
+  const menu = picker.querySelector(".season-links");
+  const vendorUrl = new URL("vendor/liquid-glass.js", document.currentScript.src);
+  const usePlainMenu = matchMedia("(prefers-reduced-transparency: reduce), (forced-colors: active)");
+  let loadRenderer;
+  let disconnect;
+
+  function close() {
+    picker.open = false;
+  }
+
+  document.addEventListener("click", event => {
+    if (picker.open && !picker.contains(event.target)) close();
+  });
+  picker.addEventListener("keydown", event => {
+    if (event.key !== "Escape" || !picker.open) return;
+    close();
+    summary.focus();
+  });
+
+  async function syncGlass() {
+    if (!picker.open || usePlainMenu.matches) {
+      disconnect?.();
+      disconnect = undefined;
+      return;
+    }
+    loadRenderer ??= new Promise(resolve => {
+      const script = document.createElement("script");
+      script.src = vendorUrl.href;
+      script.onload = () => resolve(window.aclLiquidGlass);
+      script.onerror = () => resolve(null);
+      document.head.append(script);
+    });
+    const renderer = await loadRenderer;
+    if (renderer && picker.open && !usePlainMenu.matches && !disconnect) {
+      disconnect = renderSeasonGlass(menu, renderer);
+    }
+  }
+  picker.addEventListener("toggle", syncGlass);
+  usePlainMenu.addEventListener("change", syncGlass);
+  if (picker.open) syncGlass();
+}
+
+function renderSeasonGlass(menu, { getGlassEngine, drawDom, DESIGN_HEIGHT }) {
+  const engine = getGlassEngine();
+  if (!engine) return;
+
+  const canvas = document.createElement("canvas");
+  const ctx = canvas.getContext("2d");
+  if (!ctx) return;
+  canvas.className = "season-glass";
+  canvas.setAttribute("aria-hidden", "true");
+  menu.prepend(canvas);
+
+  const repaint = () => {
+    view.dirty = true;
+    view.repaint = true;
+    engine.wake();
+  };
+  const view = {
+    canvas, ctx, visible: true, dirty: true,
+    step: () => false,
+    lens: () => {
+      const { left, top, right, bottom, width, height } = menu.getBoundingClientRect();
+      if (!width || !height) return null;
+      const unit = height / DESIGN_HEIGHT;
+      return {
+        left: -menu.clientLeft, top: -menu.clientTop, width, height, unit,
+        cx: width / 2, cy: height / 2, hx: width / 2, hy: height / 2,
+        radius: 14, bodyX: 0, bevel: 11, shadow: 0,
+        shadowSoftness: 0, shadowOffset: 0, strength: 0.7,
+        color: [0.95, 0.99, 0.97], surface: [0.98, 0.98, 0.97],
+        edgeClear: 0.2, cursorLight: false, pointerLight: false, choices: false,
+        screenX: left + width / 2, screenY: top + height / 2,
+        refraction: {
+          paint: backdrop => {
+            backdrop.fillStyle = getComputedStyle(document.body).backgroundColor;
+            backdrop.fillRect(0, 0, width, height);
+            drawDom(backdrop, document.body, {
+              origin: { left, top },
+              region: { left, top, right, bottom },
+              skip: element => element === menu,
+              onStale: repaint
+            });
+          },
+          refract: 12, magnify: 0, dispersion: 0.07,
+          blurCenter: 0.35, blurEdge: 1.5, blur: 4, frost: 0.84,
+          bezel: { depth: 12, bend: 9, shine: 0.85 }
+        }
+      };
+    },
+    drawn: () => { menu.dataset.glassReady = ""; },
+    lost: () => { delete menu.dataset.glassReady; }
+  };
+  const resize = new ResizeObserver(repaint);
+  resize.observe(menu);
+  window.addEventListener("scroll", repaint, { capture: true, passive: true });
+  engine.add(view);
+  return () => {
+    resize.disconnect();
+    window.removeEventListener("scroll", repaint, true);
+    engine.remove(view);
+    canvas.remove();
+    delete menu.dataset.glassReady;
+  };
+}
