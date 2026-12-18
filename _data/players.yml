@@ -178,3 +178,9 @@
   flag: "assets/acl/flags/br.webp"
   portrait: "assets/acl/players/gabriel-moscardo.webp"
   portraitSource: "https://www.geniescout.com/scope/2000208439.png"
+"Peque Fernández":
+  birthday: "2002-10-04"
+  nationality: "西班牙"
+  flag: "assets/acl/flags/es.webp"
+  portrait: "assets/acl/players/peque-fernandez.webp"
+  portraitSource: "https://www.geniescout.com/scope/67295757.png"

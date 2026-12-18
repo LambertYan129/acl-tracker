@@ -77,15 +77,24 @@
   links: [{"label": "12 月 3 日术后｜科隆博", "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/03/calcio-genoa-colombo-operato-al-ginocchio-a-lione-da-sonnery-cottet_cb5c783b-95e7-47eb-8a65-4cf19882fcb5.html"}]
 "2026-11-23|Manu Sánchez":
   event: "莱万特马努-桑切斯在西甲第 13 轮主场对埃尔切的比赛中左膝受伤，第 56 分钟被换下。莱万特次日公布检查结果。"
-  injury: "左膝前十字韧带断裂。莱万特 11 月 24 日通报将安排手术，截至 12 月 6 日未查到术后公告。"
+  injury: "左膝前十字韧带断裂，合并外侧半月板损伤。12 月 10 日在马德里由 Manuel Leyes 医生手术修复前十字韧带和外侧半月板，手术无并发症，随后在莱万特医疗团队监督下于瓦伦西亚开始康复。"
   noticeDate: "2026-11-24"
   sourceLabel: "莱万特 · 马努-桑切斯医疗公告"
   extraLabel: "西甲官方 · 比赛记录"
   extraUrl: "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-levante-ud-elche-cf-13"
+  links: [{"label": "12 月 10 日术后｜马努-桑切斯", "url": "https://www.levanteud.com/noticias/manu-sanchez-intervenido-con-exito-de-su-lesion-de-rodilla"}]
 "2026-12-04|Gabriel Moscardo":
   event: "莫斯卡多在西甲第 15 轮客场对阿拉维斯的比赛中右膝受伤，第 33 分钟被波尔-洛萨诺换下。西班牙人次日确认右膝前十字韧带断裂。"
-  injury: "右膝前十字韧带断裂。"
+  injury: "右膝前十字韧带断裂。12 月 15 日在多哈 Aspetar 医院手术成功，12 月 16 日西班牙人确认，后续康复由巴黎圣日耳曼协调。"
   noticeDate: "2026-12-05"
   sourceLabel: "西班牙人 · 莫斯卡多医疗公告"
   extraLabel: "西甲官方 · 比赛记录"
   extraUrl: "https://www.laliga.com/es-EG/partido/temporada-2026-2027-laliga-ea-sports-deportivo-alaves-rcd-espanyol-de-barcelona-15"
+  links: [{"label": "12 月 15 日术后｜莫斯卡多", "url": "https://campaigns.rcdespanyol.com/es/noticia/gabriel-moscardo%2C-operado-con-exito/21192"}]
+"2026-12-15|Peque Fernández":
+  event: "国王杯 1/16 决赛，塞维利亚客场对卡塔赫纳。佩克首发与对手碰撞后右膝受伤，半场被费利克斯-科雷亚换下。"
+  injury: "右膝前十字韧带断裂。12 月 16 日塞维利亚官方确认伤情。"
+  noticeDate: "2026-12-16"
+  sourceLabel: "塞维利亚 · 佩克医疗公告"
+  extraLabel: "查看比赛战报"
+  extraUrl: "https://prod.sevillafc.es/actualidad/noticias/partido-directo-cartagena-sevilla-copa-del-rey-2026-2027"

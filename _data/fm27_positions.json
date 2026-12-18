@@ -330,5 +330,18 @@
       "DM": 20,
       "MC": 15
     }
+  },
+  "Peque Fernández": {
+    "source": "https://efem.club/players/67295757-Peque",
+    "version": "27.0.0",
+    "scores": {
+      "ML": 13,
+      "MC": 10,
+      "MR": 7,
+      "AML": 17,
+      "AMC": 20,
+      "AMR": 10,
+      "ST": 16
+    }
   }
 }

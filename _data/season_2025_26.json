@@ -994,7 +994,7 @@
     "flag": "assets/acl/flags/ar.webp",
     "age": 23,
     "event": "阿根廷国家队集训期间训练受伤；球员后来回顾确认日期。",
-    "injury": "据转引的阿根廷足协医疗通报，右膝前十字韧带断裂。",
+    "injury": "据转引的阿根廷足协医疗通报，右膝前十字韧带断裂。12 月 15 日恢复部分球队合练；12 月 17 日主教练维托尔-马托斯确认正在逐步融入全队训练，尚未正式复出。",
     "noticeDate": "2026-03-27",
     "originalDate": "2026-03-26",
     "extraUrl": "https://www.tycsports.com/seleccion-argentina/panichelli-scaloni-seleccion-argentina-id766770.html",
@@ -1010,7 +1010,13 @@
     },
     "birthday": "2002-10-07",
     "portrait": "assets/acl/players/fm-2000096364.webp",
-    "portraitSource": "https://www.geniescout.com/scope/2000096364.png"
+    "portraitSource": "https://www.geniescout.com/scope/2000096364.png",
+    "links": [
+      {
+        "label": "12 月 17 日康复进展｜帕尼切利",
+        "url": "https://www.alsasports.fr/football/vitor-matos-panichelli-balde-retour-etape-par-etape/90297/"
+      }
+    ]
   },
   "2026-03-26|Keke Topp": {
     "nationality": "德国",
