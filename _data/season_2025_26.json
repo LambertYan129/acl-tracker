@@ -384,7 +384,7 @@
     "flag": "assets/acl/flags/it.webp",
     "age": 18,
     "event": "联赛杯对南安普顿，利物浦首秀第 81 分钟在边线争抢后落地不稳。",
-    "injury": "前十字韧带断裂。媒体报道为左膝，利物浦后续称还有其他膝部组织受累，未列明具体结构。",
+    "injury": "前十字韧带断裂。媒体报道为左膝，利物浦后续称还有其他膝部组织受累，未列明具体结构。2026 年 12 月，莱昂尼已代表利物浦 U21 出场。12 月 23 日，主帅伊劳拉表示他已接近一线队复出。",
     "noticeDate": "2025-09-26",
     "originalDate": "2025-09-23",
     "extraUrl": "https://www.bbc.co.uk/sport/football/articles/c701lx5x4e7o",
@@ -399,7 +399,13 @@
     },
     "birthday": "2006-12-21",
     "portrait": "assets/acl/players/fm-2000259904.webp",
-    "portraitSource": "https://www.geniescout.com/scope/2000259904.png"
+    "portraitSource": "https://www.geniescout.com/scope/2000259904.png",
+    "links": [
+      {
+        "label": "12 月 23 日康复进展",
+        "url": "https://www.thisisanfield.com/2026/12/giovanni-leoni-not-far-from-liverpool-return-iraola/"
+      }
+    ]
   },
   "2025-09-27|Andrea Belotti": {
     "nationality": "意大利",

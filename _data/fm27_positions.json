@@ -343,5 +343,15 @@
       "AMR": 10,
       "ST": 16
     }
+  },
+  "Beñat Prados": {
+    "source": "https://efem.club/players/67277835-Be%C3%B1at-Prados",
+    "version": "27.0.0",
+    "conversion": "floor(positionProficiency / 5)",
+    "scores": {
+      "DC": 15,
+      "DM": 20,
+      "MC": 19
+    }
   }
 }

@@ -37,3 +37,4 @@ title: "2026–27 赛季五大联赛 ACL 伤病统计"
 | 2026-11-23 | 马努-桑切斯 | Manu Sánchez | 后卫 | 莱万特 | 西甲 | 左膝前十字韧带 | 比赛 | [查看公告](https://www.levanteud.com/en/news/parte-medico-asisa-or-manu-sanchez-26) |
 | 2026-12-04 | 加布里埃尔-莫斯卡多 | Gabriel Moscardo | 中场 | 西班牙人 | 西甲 | 右膝前十字韧带 | 比赛 | [查看公告](https://www.rcdespanyol.com/es/noticia/informe-medico-gabriel-moscardo/21141) |
 | 2026-12-15 | 佩克-费尔南德斯 | Peque Fernández | 前锋 | 塞维利亚 | 西甲 | 右膝前十字韧带 | 比赛 | [查看公告](https://sevillafc.es/actualidad/noticias/parte-medico-peque-fernandez-diciembre-2026) |
+| 2026-12-21 | 贝尼亚特-普拉多斯 | Beñat Prados | 中场 | 毕尔巴鄂竞技 | 西甲 | 右膝前十字韧带 | 比赛 | [查看公告](https://www.athletic-club.eus/noticias/2026/12/22/parte-medico-de-prados-gerenabarrena-y-galarreta/) |

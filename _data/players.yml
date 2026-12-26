@@ -184,3 +184,9 @@
   flag: "assets/acl/flags/es.webp"
   portrait: "assets/acl/players/peque-fernandez.webp"
   portraitSource: "https://www.geniescout.com/scope/67295757.png"
+"Beñat Prados":
+  birthday: "2001-02-08"
+  nationality: "西班牙"
+  flag: "assets/acl/flags/es.webp"
+  portrait: "assets/acl/players/fm-67277835.webp"
+  portraitSource: "https://www.geniescout.com/scope/67277835.png"

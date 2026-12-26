@@ -93,8 +93,16 @@
   links: [{"label": "12 月 15 日术后｜莫斯卡多", "url": "https://campaigns.rcdespanyol.com/es/noticia/gabriel-moscardo%2C-operado-con-exito/21192"}]
 "2026-12-15|Peque Fernández":
   event: "国王杯 1/16 决赛，塞维利亚客场对卡塔赫纳。佩克首发与对手碰撞后右膝受伤，半场被费利克斯-科雷亚换下。"
-  injury: "右膝前十字韧带断裂。12 月 16 日塞维利亚官方确认伤情。"
+  injury: "右膝前十字韧带断裂。12 月 16 日塞维利亚官方确认伤情。12 月 22 日，佩克在马德里接受右膝前十字韧带手术，手术顺利。"
   noticeDate: "2026-12-16"
   sourceLabel: "塞维利亚 · 佩克医疗公告"
   extraLabel: "查看比赛战报"
   extraUrl: "https://prod.sevillafc.es/actualidad/noticias/partido-directo-cartagena-sevilla-copa-del-rey-2026-2027"
+  links: [{"label": "12 月 22 日手术公告｜佩克", "url": "https://sevillafc.es/actualidad/noticias/intervencion-peque-diciembre-2026"}]
+"2026-12-21|Beñat Prados":
+  event: "西甲主场对皇家贝蒂斯。普拉多斯第 55 分钟替补登场，第 87 分钟在无接触情况下扭伤右膝，被担架抬离球场。"
+  injury: "右膝前十字韧带断裂。毕尔巴鄂竞技于 12 月 22 日确认伤情。2025 年 9 月受伤的是左膝。"
+  noticeDate: "2026-12-22"
+  sourceLabel: "毕尔巴鄂竞技 · 普拉多斯医疗公告"
+  extraLabel: "查看受伤经过"
+  extraUrl: "https://www.futbolfantasy.com/laliga/noticias/158271-benat-prados-se-retira-en-camilla-ante-el-betis"
